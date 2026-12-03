@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+dist/
+build/
+*.spec
+*.db
+*.db-shm
+*.db-wal
+*.xlsx
+*.xls
+/Box_Name_Checker/
+/HANDOFF_CONTEXT.md
+/tests/test_sample_file.py
